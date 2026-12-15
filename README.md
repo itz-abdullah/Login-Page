@@ -1,62 +1,46 @@
 # Login Page
 
-A modern animated login and registration interface built with HTML, CSS, and JavaScript.
+This is a login and registration page I made using HTML, CSS, and JavaScript.
+
+I tried to make the design simple but attractive, with smooth animations and a dark background.
 
 ## Features
 
-- Animated login and registration forms
-- Smooth form switching transitions
-- Curved background animations
-- Dark theme with pink accents
-- Floating input labels
-- Interactive buttons and hover effects
-- Boxicons integration
+- Login and registration forms
+- Animated form switching
+- Curved background design
+- Username and password fields
+- Icons using Boxicons
+- Hover effects
+- Smooth CSS transitions
 
 ## Technologies Used
 
-| Technology | Purpose |
+- HTML
+- CSS
+- JavaScript
+- Boxicons
+
+## Project Files
+
+| File | Description |
 |---|---|
-| HTML5 | Structure and form elements |
-| CSS3 | Styling, animations, and transitions |
-| JavaScript | Form switching and interactivity |
-| Boxicons | User interface icons |
+| `index.html` | Page structure |
+| `style.css` | Design and animations |
+| `script.js` | Login and registration form switching |
 
-## Project Structure
+## How to Run
 
-```text
-Login-Page/
-├── .vscode/
-│   └── settings.json
-├── index.html
-├── script.js
-├── style.css
-└── README.md
-```
-
-## Getting Started
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/itz-abdullah/Login-Page.git
-   ```
-
-2. Open the project folder in VS Code.
-
-3. Open `index.html` in your browser or run it using Live Server.
-
-## Preview
-
-A preview screenshot of the interface can be added here.
+1. Clone this repository.
+2. Open the project in VS Code.
+3. Run `index.html` using Live Server or open it directly in your browser.
 
 ## Note
 
-This project is a front-end UI demonstration. It does not include backend authentication or database integration.
+This is a front-end project. Login and registration are currently UI-based and are not connected to a backend.
 
 ## Author
 
-**Abdullah**
+Abdullah
 
-[GitHub Profile](https://github.com/itz-abdullah)
-
-[Repository](https://github.com/itz-abdullah/Login-Page)
+[GitHub](https://github.com/itz-abdullah)
